@@ -17,5 +17,5 @@ public interface MedicoRepository extends JpaRepository<Medico, Long> {
 
     List<Medico> findByIsActiveTrue();
 
-    Optional<Medico> findByUserId(Long userId);
+    Boolean existsByEmail(String email);
 }

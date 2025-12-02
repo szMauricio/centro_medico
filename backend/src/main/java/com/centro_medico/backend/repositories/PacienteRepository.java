@@ -15,5 +15,5 @@ public interface PacienteRepository extends JpaRepository<Paciente, Long> {
 
     boolean existsByDni(String dni);
 
-    Optional<Paciente> findByUserId(Long userId);
+    Boolean existsByEmail(String email);
 }
